@@ -14,6 +14,7 @@ io.on("connection", (socket) => {
     })
 })
 
+
 server.listen(8080, () => console.log("Server escutando na porta 8080"))
 
 export { io }
